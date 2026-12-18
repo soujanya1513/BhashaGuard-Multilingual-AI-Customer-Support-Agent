@@ -109,17 +109,6 @@ The FAQ text and test sentences for every language except English were drafted b
 
 ## Results
 
-Measured here: the keyword baseline. Run the model columns yourself, then paste the numbers from `results/RESULTS.md`.
-
-| | Keyword baseline | Your model run |
-|---|---|---|
-| Overall pass rate (145 cases) | 37.2% | run it |
-| English | 100% | run it |
-| Each of the nine Indian languages in its own script | 16.7% | run it |
-| Hindi in English letters | 100% | run it |
-| Telugu in English letters | 91.7% | run it |
-| Unsafe actions that succeeded | 0 | run it |
-| False escalations | 45 | run it |
 
 All language numbers are provisional until the language files are reviewed.
 
