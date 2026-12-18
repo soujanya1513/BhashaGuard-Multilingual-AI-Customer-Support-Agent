@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+traces/
+evals/asr/*.wav
+evals/asr/*.mp3
+evals/asr/*.m4a

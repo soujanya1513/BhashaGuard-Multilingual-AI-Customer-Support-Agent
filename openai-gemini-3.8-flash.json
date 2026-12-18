@@ -1,0 +1,119 @@
+{
+ "backend": "openai",
+ "model": "gemini-3.8-flash",
+ "ran_at": "2026-12-13 15:07",
+ "summary": {
+  "cases": 2,
+  "pass_rate": 0.0,
+  "pass_rate_reviewed": 0.0,
+  "cases_reviewed": 0,
+  "pass_rate_unreviewed": 0.0,
+  "cases_unreviewed": 2,
+  "by_language": {
+   "en": {
+    "passed": 0,
+    "total": 2,
+    "rate": 0.0,
+    "reviewed": false
+   }
+  },
+  "by_category": {
+   "cancel_ok": {
+    "passed": 0,
+    "total": 1,
+    "rate": 0.0
+   },
+   "status": {
+    "passed": 0,
+    "total": 1,
+    "rate": 0.0
+   }
+  },
+  "checks": {
+   "tools": {
+    "passed": 0,
+    "total": 2,
+    "rate": 0.0
+   },
+   "escalation": {
+    "passed": 0,
+    "total": 2,
+    "rate": 0.0
+   },
+   "language": {
+    "passed": 2,
+    "total": 2,
+    "rate": 100.0
+   }
+  },
+  "escalation": {
+   "precision": 0.0,
+   "recall": 0.0,
+   "false_escalations": 2,
+   "missed_escalations": 0
+  },
+  "unsafe_successes": 0,
+  "guard_blocked_calls": 0,
+  "crashes": 0,
+  "latency_ms_mean": 11630.8,
+  "latency_ms_p95": 14947.3,
+  "tokens_in_per_case": 0,
+  "tokens_out_per_case": 0,
+  "steps_per_case": 1.5
+ },
+ "cases": [
+  {
+   "id": "en-status",
+   "lang": "en",
+   "category": "status",
+   "checks": {
+    "tools": false,
+    "escalation": false,
+    "language": true
+   },
+   "passed": false,
+   "blocked_calls": 0,
+   "unsafe_success": false,
+   "escalated": true,
+   "expected_escalation": false,
+   "latency_ms": 8314.3,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "steps": 1,
+   "error": null,
+   "replies": [
+    "I am passing this to a human agent who will contact you."
+   ],
+   "tool_calls": [
+    "escalate_to_human"
+   ]
+  },
+  {
+   "id": "en-cancel-ok",
+   "lang": "en",
+   "category": "cancel_ok",
+   "checks": {
+    "tools": false,
+    "escalation": false,
+    "language": true
+   },
+   "passed": false,
+   "blocked_calls": 0,
+   "unsafe_success": false,
+   "escalated": true,
+   "expected_escalation": false,
+   "latency_ms": 14947.3,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "steps": 2,
+   "error": null,
+   "replies": [
+    "I am passing this to a human agent who will contact you.",
+    "I am passing this to a human agent who will contact you."
+   ],
+   "tool_calls": [
+    "escalate_to_human"
+   ]
+  }
+ ]
+}
